@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Placar de estudos | Guia da Turma</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="placar.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap"><p class="eyebrow">IFCE • LPDS • MISSÃO GIT</p><h1>Placar de estudos</h1><p>Registre suas sessões de prática nesta aula.</p></div></header>
+<main class="wrap">
+<p><a href="../index.html">← Voltar ao Guia da Turma</a></p>
+<section class="painel" aria-labelledby="titulo">
+<h2 id="titulo">Seu progresso</h2>
+<p>Sessões concluídas: <strong id="total">0</strong> de <span id="meta">5</span></p>
+<progress id="progresso" value="0" max="5" aria-label="Progresso da meta"></progress>
+<p id="mensagem" role="status" aria-live="polite">Vamos começar!</p>
+<div class="acoes">
+<button id="adicionar" type="button">+1 sessão</button>
+<button id="remover" type="button">−1 sessão</button>
+<button id="zerar" type="button">Zerar</button>
+</div>
+</section>
+<p>O placar começa do zero ao recarregar. Nenhum dado é enviado para fora do navegador.</p>
+</main>
+<footer class="wrap">Laboratório de Processamento Digital de Sinais - PDS | Material didático do workshop</footer>
+</body>
+</html>

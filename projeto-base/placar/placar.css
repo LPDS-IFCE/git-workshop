@@ -1,0 +1,7 @@
+.painel { background: white; padding: 1.5rem; border: 1px solid #cbd5e1; border-radius: 12px; max-width: 650px; }
+.painel strong { font-size: 2rem; color: #1e3a8a; }
+.painel progress { width: 100%; height: 1.5rem; accent-color: #1d4ed8; }
+.acoes { display: flex; flex-wrap: wrap; gap: .75rem; }
+.acoes button { padding: .7rem 1rem; background: #1e3a8a; border: 0; color: white; border-radius: 6px; cursor: pointer; font: inherit; }
+.acoes button:focus-visible { outline: 3px solid #ea580c; outline-offset: 3px; }
+.acoes button:disabled { opacity: .5; cursor: not-allowed; }
